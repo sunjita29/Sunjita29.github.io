@@ -8,12 +8,12 @@ I bring 14+ years of experience across digital product development, banking soft
 
 ## Case studies
 
-| | Product | Role |
-|---|---|---|
-| 01 | **Cloud-based lending platform** – omnichannel customer acquisition | Product Owner |
-| 02 | **Product labelling** – connecting enterprise data with operational workflows | Product Owner |
-| 03 | **Bank peer benchmarking** – turning data into business insights | Product Owner and Delivery Manager |
-| 04 | **Strategic workforce planning** – from complex spreadsheets to digital software | Product Owner and Delivery Manager |
+| | Product |
+|---|---|
+| 01 | **Cloud-based lending platform** – omnichannel customer acquisition |
+| 02 | **Product labelling** – connecting enterprise data with operational workflows |
+| 03 | **Bank peer benchmarking** – turning data into business insights |
+| 04 | **Strategic workforce planning** – from complex spreadsheets to digital software |
 
 Selected results: five banking channels brought into one application workflow · ~75% less time per relabelling task · user satisfaction from 2.5 to 4 out of 5 · scenario planning from days to hours.
 
