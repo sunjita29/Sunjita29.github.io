@@ -21,5 +21,4 @@ Companies, clients and products are anonymised. Screens are recreations made for
 
 ## Contact
 
-- Email: sunjita.singh@gmail.com
 - LinkedIn: [linkedin.com/in/sunjita](https://www.linkedin.com/in/sunjita/)
